@@ -6,3 +6,11 @@ NO_CACHING|Без кеширования||
 CACHING_IN_USER_SESSION_SCOPE|Запрос кешируется на уровне сессии пользователя|Кеш "сбросится" если пользователь перелогинится|
 CACHING_IN_APPLICATION_SCOPE|Запрос кешируется на уровне текущего приложения||
 CACHING_IN_SERVER_SCOPE|Запрос кешируется на уровне серевера||
+
+
+пример:
+```xml
+<rule type="page" mode="on" history="on">
+      <caching>CACHING_IN_USER_SESSION_SCOPE</caching>
+</rule>
+```
