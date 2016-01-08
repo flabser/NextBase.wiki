@@ -1,1 +1,1 @@
-Оддше
+NextBase at glance
