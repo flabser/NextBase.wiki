@@ -15,7 +15,7 @@ element|type|тип вложенного элемента|~~STATIC_TAG~~,SCRIPT,
 element>name||ID вложенного тега. Используется для указания корневого тега для результата вложенного элемента|любое значение или допустимо не указывать, в этом случае тег будет отсутствовать|
 element>value||указывается имя правила при type=INCLUDED_PAGE|ID вложенного правила|
 element>events>doscipt||Указывается скрипт при type=SCRIPT_PAGE|каноническое имя класса скрипта|
-element>events>doscipt|source|тип скрипта|~~FILE~~, GROOVY_FILE, JAVA_CLASS|
+element>events>doscipt|source|тип скрипта|~~FILE~~, GROOVY_FILE, JAVA_CLASS. При указании GROOVY сервeр сам способен  откомпилиповать исходный (*.groovy )файл и запустить, в случае JAVA файл должен быть откомпилирован заранее|
 
 пример:
 ```xml
