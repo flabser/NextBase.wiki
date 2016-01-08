@@ -1,0 +1,28 @@
+правило Page описывает структуру будущего документа, который затем отобразится в браузере в виде HTML страницы после XSL преоброзования.
+
+
+
+пример:
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<rule type="page" mode="on" history="on">
+	<description></description>
+	<caching>NO_CACHING</caching>
+	<xsltfile>DEFAULT</xsltfile>
+	<element mode="ON" type="INCLUDED_PAGE">
+		<name>outline</name>
+		<value>outline</value>
+	</element>
+	<element mode="ON" type="SCRIPT">
+		<name>view_content</name>
+		<events>
+			<doscript source="JAVA_CLASS">municipalproperty.page.view.AutomobileView</doscript>
+		</events>
+	</element>
+	 <element mode="ON" type="INCLUDED_PAGE">
+		<name>share_view_captions</name>
+		<value>share_view_captions</value>
+	</element>
+	
+</rule>
+```
